@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "- Współpraca z Foldhubem: gdy jest zainstalowany, przycisk „Aktualizacja” otwiera Foldhub, który robi kopię danych i instaluje nową wersję.\n- Język i motyw ze wspólnych ustawień fold (Foldhub), dopóki nie wybierzesz własnych w menu Widok. Kadrfold pamięta je między uruchomieniami.\n- Starsza wersja Kadrfold nie otworzy danych zapisanych przez nowszą (wyjaśnia, co zrobić).\n- Instalator w pełni po polsku.",
-  "pub_date": "2026-12-04T08:58:16Z",
+  "version": "0.1.4",
+  "notes": "- Auto-montaż rozpoznaje rodzaj dźwięku (cisza, ambient, muzyka) małym modelem YAMNet na Twoim komputerze. Model (16 MB) pobierasz jednym przyciskiem w oknie Auto-montaż; bez niego cięcie ciszy działa jak dawniej.\n- Jeden suwak czułości, a po rozwinięciu „Więcej ustawień” osobne suwaki dla ciszy, ambientu i muzyki. Muzyka bez mowy domyślnie nie jest cięta (możesz to włączyć).\n- Analizowane są tylko ścieżki z mową; krótkie pauzy między zdaniami wykrywane jak dawniej.\n- Nowy wygląd według stylu rodziny fold: kolory, pasek i sygnet jak w innych programach fold, czytelniejszy motyw jasny.",
+  "pub_date": "2026-12-04T18:03:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFU2MW45VWphQUFLL1Uxcjd5bXJiKzRxaWowZGdiRHo5QkNJdGpKQlBZOHFMRmhTRXN3Uk1VaU1ZeUJGckV0R1poWlBjaFJ0RmtQZzEwOHRPSkhiUWVjTkw4OGE0ekEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc0NjI2CWZpbGU6S2FkcmZvbGRfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCmkyNGlLZU5OaVcwWlZmR2lEaklEOE1ucDdheGtlemdGdCt5RitHYXQ1aDFIWEVCWkNJSzBjSDFiYmhiNE9tNVVQd1k3dUhhTnJjUHJNeGpSMnk3SUNnPT0K",
-      "url": "https://github.com/Crimyan/kadrfold/releases/download/v0.1.3/Kadrfold_0.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFU2MW45VWphQVBid29VUnY0MUhycVZQYys4Yk56YnN1eVgvaWdkWnROSFhwTE5ZK1UvUDQ4NStwVXV1WWZpQktoVUdjVWhmOFZMZVptdFVvbTNQcVVvOHFVSmIxZGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA3Mjc2CWZpbGU6S2FkcmZvbGRfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40CjdSS0pGVFVJRWZ6cFJ3MDVrTXo5ZncvYUZEMEdkN2pYckJMdWVtRmxMcHBlbFF6VWNLenNuOVcycHRyUnBiQUUrWHJFbnQ3MnY3Zm84MXplcnBtUkN3PT0K",
+      "url": "https://github.com/Crimyan/kadrfold/releases/download/v0.1.4/Kadrfold_0.1.4_x64-setup.exe"
     }
   }
 }
